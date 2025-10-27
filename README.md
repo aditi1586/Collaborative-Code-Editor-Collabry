@@ -23,6 +23,14 @@ A collaborative, real-time code editor where users can seamlessly code together.
 - 🤖 Copilot: An AI-powered assistant that generates code, allowing you to insert, copy, or replace content seamlessly within your files.
 
 
+## 👩‍💻 My Role - Aditi
+- Implemented backend real-time synchronization using Socket.IO
+- Handled session management and MongoDB data persistence
+- Integrated frontend Socket.IO events in React for live updates
+- Assisted in testing and deployment
+
+
+
 ## 💻 Tech Stack
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
